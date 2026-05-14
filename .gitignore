@@ -1,0 +1,12 @@
+# 个人设置
+.pomodoro_settings.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 系统文件
+desktop.ini
+Thumbs.db
